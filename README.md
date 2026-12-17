@@ -13,7 +13,15 @@ This does two things, in `~/.claude` (or `$CLAUDE_CONFIG_DIR` if set):
 - copies the skill to `skills/caveman-bangla/SKILL.md` (an existing different copy is saved as `.bak` first)
 - appends one line to `CLAUDE.md` telling Claude to load the skill when you write in Bangla or Banglish
 
-Running it again changes nothing. To uninstall, delete the folder and the line.
+Running it again changes nothing.
+
+## Uninstall
+
+```sh
+npx caveman-bangla --uninstall
+```
+
+Removes the skill and that one line. If you've edited the skill, it's left in place.
 
 ## Benchmark
 

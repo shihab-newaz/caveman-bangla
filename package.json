@@ -1,6 +1,6 @@
 {
   "name": "caveman-bangla",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Installs the caveman-bangla skill for Claude Code: terse Bangla replies, fewer output tokens",
   "license": "MIT",
   "repository": {
