@@ -1,24 +1,35 @@
 # caveman-bangla
 
-A Claude Code skill: terse colloquial Dhaka Bangla replies, with full-length answers for destructive commands.
+A skill for Claude Code, Codex, OpenCode, Antigravity and anything that reads `AGENTS.md`: terse colloquial Dhaka Bangla replies, with full-length answers for destructive commands.
 
 ## Install
 
 ```sh
-npx caveman-bangla
+npx caveman-bangla                  # Claude Code
+npx caveman-bangla codex            # Codex
+npx caveman-bangla opencode         # OpenCode
+npx caveman-bangla agy              # Antigravity CLI
+npx caveman-bangla all              # all four
+npx caveman-bangla agents-md        # ./AGENTS.md in the current project
 ```
 
-This does two things, in `~/.claude` (or `$CLAUDE_CONFIG_DIR` if set):
+Each target gets a copy of `SKILL.md` and one line in its instructions file, telling it to use the skill when you write in Bangla or Banglish:
 
-- copies the skill to `skills/caveman-bangla/SKILL.md` (an existing different copy is saved as `.bak` first)
-- appends one line to `CLAUDE.md` telling Claude to load the skill when you write in Bangla or Banglish
+- `claude`: `~/.claude/skills/caveman-bangla/` + `~/.claude/CLAUDE.md`
+- `codex`: `~/.codex/caveman-bangla/` + `~/.codex/AGENTS.md` (or `AGENTS.override.md` if you use one)
+- `opencode`: `~/.config/opencode/caveman-bangla/` + `~/.config/opencode/AGENTS.md`. If you have no OpenCode `AGENTS.md`, OpenCode reads your `CLAUDE.md`, so nothing is created; install `claude` instead
+- `agy`: `~/.gemini/caveman-bangla/` + `~/.gemini/GEMINI.md`
+- `agents-md`: `./.agents/caveman-bangla/` + `./AGENTS.md`
 
-Running it again changes nothing.
+Running it again changes nothing. An existing different `SKILL.md` is saved as `.bak` first.
 
 ## Uninstall
 
+Same command with `--uninstall`:
+
 ```sh
 npx caveman-bangla --uninstall
+npx caveman-bangla all --uninstall
 ```
 
 Removes the skill and that one line. If you've edited the skill, it's left in place.

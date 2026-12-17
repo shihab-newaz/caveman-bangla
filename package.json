@@ -1,7 +1,7 @@
 {
   "name": "caveman-bangla",
   "version": "1.1.0",
-  "description": "Installs the caveman-bangla skill for Claude Code: terse Bangla replies, fewer output tokens",
+  "description": "Terse Bangla replies for Claude Code, Codex, OpenCode, Antigravity and AGENTS.md, with fewer output tokens",
   "license": "MIT",
   "repository": {
     "type": "git",
