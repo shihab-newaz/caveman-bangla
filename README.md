@@ -5,11 +5,8 @@ A Claude Code skill: terse colloquial Dhaka Bangla replies, with full-length ans
 ## Install
 
 ```sh
-git clone https://github.com/shihab-newaz/caveman-bangla.git
-npx ./caveman-bangla
+npx caveman-bangla
 ```
-
-`npx github:shihab-newaz/caveman-bangla` is the one-command form, but npm 12 blocks installs from git by default.
 
 This does two things, in `~/.claude` (or `$CLAUDE_CONFIG_DIR` if set):
 

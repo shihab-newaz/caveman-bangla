@@ -2,7 +2,14 @@
   "name": "caveman-bangla",
   "version": "1.0.0",
   "description": "Installs the caveman-bangla skill for Claude Code: terse Bangla replies, fewer output tokens",
-  "bin": "install.js",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shihab-newaz/caveman-bangla.git"
+  },
+  "bin": {
+    "caveman-bangla": "install.js"
+  },
   "files": ["install.js", "SKILL.md"],
   "engines": { "node": ">=18" }
 }
