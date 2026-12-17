@@ -26,4 +26,6 @@ Running it again changes nothing. To uninstall, delete the folder and the line.
 
 Graded by Claude against a per-prompt checklist. The destructive-command rule was tuned on these same prompts, and savings in an agentic coding session will be smaller.
 
+Prompts, checklist, runner and full report are in [`benchmark/`](benchmark/).
+
 Bangla script renders badly in most terminals. It reads fine in the VS Code extension.
